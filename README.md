@@ -1,1 +1,5 @@
 ![Always Judging](minnie.jpeg)
+![Derp Snooze](minniee.jpeg)
+![Cozy?](minnieee.jpeg)
+![To Battle!](minnieeee.jpeg)
+![ZZZ](minnieeeee.jpeg)
